@@ -1,0 +1,85 @@
+shot	start	end	len	words	picture	camera
+1	0.00	1.30	1.30	In this world,	snowy town at night, warm windows	slow push-in
+2	1.30	3.00	1.70	on your thirteenth birthday,	cake with 13 candles, a kid blows	close, drift
+3	3.00	4.19	1.19	you find out which monster	black card slides under a door	floor level, track with the card
+4	4.19	5.49	1.31	will hunt you forever.	card flips, red glow, eyes in the door gap	snap zoom
+5	5.49	6.61	1.11	My name is Leo,	Leo on his bed, worried, label LEO	push-in
+6	6.61	8.25	1.64	and yesterday, I got the one	the card in his hands	over shoulder
+7	8.25	9.53	1.29	that took my dad.	photo: Dad in red cap with little Leo	push-in on the cap
+8	9.53	12.29	2.76	You see, it comes on a black card under your door.	three doors in a row, a card slides under each	side dolly
+9	12.29	13.93	1.63	Every monster has one rule.	card close, "RULE:" glows	tilt
+10	13.93	15.95	2.02	Follow it, and it can never touch you.	claw stops at an invisible wall in front of a calm kid, sparks	orbit
+11	15.95	16.69	0.74	My best friend Mia	Mia at her locker waves, label MIA	push-in
+12	16.69	19.12	2.44	got SCP-173.	her card flips: SCP-173	snap
+13	19.12	20.64	1.52	It can only move when you blink,	hallway: the statue is suddenly closer on each cut	locked, jump cuts
+14	20.64	23.00	2.35	so Mia learned to blink one eye at a time.	Mia blinks left eye, then right eye	close, bob
+15	23.00	24.24	1.24	My neighbor got Bloody Mary,	the neighbor at his door holding the card	low angle
+16	24.24	26.54	2.30	so there isn't a single mirror in his house.	he shaves blind at an empty frame, foam on his nose	drift
+17	26.54	28.48	1.95	And my grandma got Krampus.	Grandma knitting; Krampus passes the window behind her	slow pan
+18	28.48	29.62	1.14	He only takes bad people,	Krampus stuffs a burglar into his sack	follow
+19	29.62	31.60	1.98	so now she's the nicest person in town.	Grandma hands out cookies, helps a man cross the street	arc
+20	31.60	33.03	1.43	Out of pure fear.	her frozen smile, eye twitching; Krampus on a roof	push-in
+21	33.03	35.30	2.27	But my dad got the Skinwalker.	dark card flips: SKINWALKER	snap, shake
+22	35.30	36.20	0.90	Its rule:	rule text close	tilt
+23	36.20	37.88	1.69	never answer when it calls you	dark pine woods, a tall shape between the trees	slow push
+24	37.88	39.26	1.37	with the voice of someone you love.	a door at night, light under it, a soft voice	locked, breathing light
+25	39.26	40.52	1.26	Six years ago,	flashback grade: little Leo asleep	drift
+26	40.52	41.91	1.39	it called him with my voice.	Dad wakes up in bed, eyes open, listening	push-in
+27	41.91	42.76	0.85	He answered,	Dad puts on the red cap, walks to the door	follow
+28	42.76	44.72	1.96	and by morning, his bed was empty.	empty bed, morning light; Mom in the doorway	slow pull-out
+29	44.72	47.58	2.85	Yesterday, my card slid under the door.	Leo's door, the card slides in	floor level
+30	47.58	49.14	1.57	I turned it over.	Leo's hand turns it	close
+31	49.14	49.88	0.74	Skinwalker.	card reveal; Leo's shocked face	snap zoom ×2
+32	49.88	51.18	1.30	Grandma just whispered,	Grandma holds Leo's hand	two-shot
+33	51.18	54.00	2.82	Monsters weren't always monsters.	Grandma's eyes; Krampus outside the window	slow push
+34	54.00	55.70	1.70	That night, I lock my door,	hand turns the lock	close
+35	55.70	57.16	1.46	pull the blanket over my head,	Leo under the blanket, phone glow	top-down drift
+36	57.16	57.88	0.71	and wait.	dark room, the clock on the desk	wide, still breathing
+37	57.88	59.56	1.69	At three o'clock exactly,	clock 2:59 → 3:00	macro
+38	59.56	60.49	0.93	someone knocks.	door from inside, three knocks, feet shadows in the gap	locked
+39	60.49	64.94	4.45	Leo, honey? It's Mom. Open the door.	door gap, the shadow shifts	slow push
+40	64.94	65.81	0.87	I don't move,	Leo's eyes over the blanket	extreme close
+41	65.81	67.90	2.09	and then my phone lights up with a text from Mom:	phone glow on his face	push
+42	67.90	69.89	1.99	Are you awake? Don't leave your room.	phone screen, text bubble	screen insert
+43	69.89	71.10	1.20	She's in her room,	Mom in bed, typing, terrified	handheld drift
+44	71.10	72.48	1.39	so who's at my door?	door gap: the shadow has long thin legs	push, shake
+45	72.48	76.35	3.86	Leo? I'm scared, let me in.	small knocks low on the door	low angle
+46	76.35	78.10	1.75	Now it sounds like my little sister.	the sister asleep in her own bed	drift
+47	78.10	79.27	1.17	Then the knocking moves,	Leo's head turns slowly	orbit
+48	79.27	80.92	1.66	from my door to my window.	frosty window, a long finger knocks	push
+49	80.92	82.70	1.78	And my room is on the second floor.	exterior: lit 2nd-floor window, a tall shape beside it	wide, slow crane
+50	82.70	84.22	1.52	Something scratches across the roof,	ceiling, snow dust falls from cracks	shake
+51	84.22	85.55	1.32	and the lights go out.	the night light dies, the room turns blue	locked
+52	85.55	86.99	1.45	Then, from under my bed,	under the bed: darkness	floor level push
+53	86.99	88.91	1.92	a voice whispers, "Leo.	two pale eye glints open	snap
+54	88.91	90.22	1.31	It's my voice.	Leo's terrified face	fast push-in
+55	90.22	91.11	0.89	I run down the hall	Leo runs, camera behind	follow, fast
+56	91.11	92.29	1.19	and down the stairs.	Leo jumps the stairs	whip
+57	92.29	93.44	1.15	The front door is wide open,	entrance, door open, moonlight	wide
+58	93.44	94.97	1.53	and snow is blowing in.	snow swirls across the floor	low angle
+59	94.97	96.73	1.76	And there, in the moonlight,	doorway frames the yard	slow push
+60	96.73	97.78	1.05	it's standing.	the Skinwalker at the woods' edge, backlit by the moon	held, symmetric (3–4 s)
+61	97.78	99.09	1.31	It's nine feet tall,	tilt up its long legs	low angle tilt
+62	99.09	100.44	1.34	with arms like dead branches	arm and branch fingers	track
+63	100.44	102.22	1.78	and a face like a deer skull.	skull face, faint eye glints	slow push
+64	102.22	104.17	1.95	And on its head is a red cap.	the red cap, snow on it	macro
+65	104.17	105.31	1.14	Dad's red cap,	match cut to the cap in the photo (shot 7)	match cut
+66	105.31	107.49	2.18	the one he wore the night he disappeared.	flashback: Dad puts on the cap (shot 27)	flashback grade
+67	107.49	109.99	2.50	Suddenly, I understand what Grandma meant.	Leo's face; Grandma's whisper echoes	push
+68	109.99	112.76	2.77	Every monster was once a person who broke their rule.	3 quick shots: Krampus wears a wedding ring, 173 has a faded name tag, a hair clip on the covered mirror	snap cuts
+69	112.76	113.72	0.96	Dad answered,	flashback: Dad opens the door	flashback grade
+70	113.72	115.57	1.84	and now he's the one knocking.	long finger knocks on the doorframe ×3	close
+71	115.57	116.42	0.85	It steps toward me,	huge footprint in the snow	low, track
+72	116.42	118.45	2.03	and its claws reach for my face.	over Leo's shoulder: the claws come closer	slow push
+73	118.45	120.31	1.86	If I answer, it can take me.	Leo's eyes, a tear	extreme close
+74	120.31	122.10	1.79	I answer anyway.	Leo breathes in, determined	push
+75	122.10	123.13	1.03	Dad?	wide: tiny Leo before the giant, music cut	held, silence
+76	123.13	125.75	2.62	It stops with its claws an inch from my eyes.	claw tip, Leo's eye	macro
+77	125.75	129.04	3.29	And for one second, the voice that comes out of it is really his.	the skull tilts; a warm glow, Dad's face faint inside	slow push
+78	129.04	131.03	1.99	You got so tall.	Leo crying and smiling	close
+79	131.03	131.87	0.83	Then it turns around	the creature turns	orbit
+80	131.87	134.25	2.38	and walks back into the woods.	it walks into the woods, the red cap last	wide, still
+81	134.25	135.40	1.15	Every night at three,	clock 3:00	macro
+82	135.40	137.14	1.74	someone still knocks on my door.	the door, three knocks, light gap	locked
+83	137.14	138.20	1.07	I never open it.	Leo in bed looks at the door, calm	drift
+84	138.20	140.00	1.80	But I always say goodnight.	exterior: the creature sits in the snow under his window, the red cap, the moon	slow pull-out, hold

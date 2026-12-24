@@ -1,0 +1,34 @@
+{
+ "grid": 5,
+ "cell": 512,
+ "faces": [
+  "neutral",
+  "smile",
+  "happy",
+  "worried",
+  "scared",
+  "terror",
+  "shocked",
+  "determined",
+  "sad",
+  "cry",
+  "cry_smile",
+  "blink",
+  "wink_l",
+  "wink_r",
+  "whisper",
+  "fake_smile",
+  "angry",
+  "talk",
+  "sleep",
+  "listen",
+  "scream",
+  "relief",
+  "cry_scared"
+ ],
+ "krampus": [
+  "grin",
+  "blink",
+  "roar"
+ ]
+}
