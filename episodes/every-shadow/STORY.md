@@ -19,21 +19,27 @@ Status: script approved. Shot list drafted; timing is estimated until the voice 
 | Finn | none | stands under the light, no shadow |
 | Nova, 12 | her sister Luna | short hair, but her shadow has two long braids |
 
-## Characters (Roblox R6)
-- **Nova (12):** short black hair, pajamas; puts on Luna's yellow raincoat (the key prop) for the chase.
-- **Luna (12):** two long black braids. A shadow until the last scene, then in the yellow raincoat.
-- **Finn (12, missing 30 years):** pale, old-fashioned clothes.
-- **Mom, Theo, the teacher, the plumber.**
+## Characters (`lib/cast.py`)
+- **Nova (12):** short black hair, purple dotted pajamas on the birthday night; coral hoodie by day; Luna's yellow raincoat for the chase.
+- **Luna (12):** two long black braids with pink ties, freckles. A shadow until the last scene, then in the yellow raincoat.
+- **Finn (12, missing since 1996):** very pale, bowl cut, teal and purple windbreaker, light jeans.
+- **Theo:** curly hair, green hoodie. **Mom:** black ponytail, blue cardigan. **Teacher:** brown jacket, bow tie, glasses.
+- **Plumber:** a giant, bald, big ginger beard, grey coverall, tool belt.
+- The raincoat is the only strong yellow in the film.
 
-## Sets
-Nova's house (bedroom, stairs, kitchen), rainy town street at night, classroom, Finn's doorway.
+## Shadows (`lib/shadows.py`)
+Every shadow is a posable figure of its own, pressed flat on a wall or the ground, so it can move while its owner stands still.
+Owners cast no normal shadow (`no_real_shadow`). Kinds: Luna, Nova, Finn, pirate, ballerina, dog.
 
-## New to build (not in the skill's library)
-Shadows that move on their own, rain, a kitchen, a classroom, and the cast above.
+## Places (`lib/places.py`)
+Kitchen (birthday night, last morning), the sisters' room, hall with the raincoat, rainy street, Finn's doorway, classroom,
+the plumber's garage, town square with the rule stone, wall of the missing (the pirate, the ballerina and the dog hang there).
+Sheets for approval: `design/sheets/`.
 
 ## Shadow continuity (check on every shot)
 - **No shadow:** anyone under twelve (little Nova too), Finn since he came home, Luna in the last scene.
 - **Someone else's shadow:** everyone twelve or older. Nova has Luna's (two braids) from her birthday on.
+- **Before her birthday** Nova has no shadow: never show one in the "You see" and "But" parts.
 - **Last scene:** Nova is only a shadow, with short hair. Shadows copy their owner until the night scene.
 
 ## Shot list (85 shots, one per phrase, shown literally)
