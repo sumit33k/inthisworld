@@ -307,6 +307,7 @@ def street(night=True):
             y = 8 + i * 19 + (9 if s > 0 else 0)
             lp = props.lamp_post(f'Lamp{s}_{i}', (s * 7.7, y, 0.4), 0, energy=1500, height=11.5)
             on = y > 24
+            bpy.data.objects[lp['light']].data.use_shadow = y < 50           # far lamps: keep EEVEE's shadow pool free
             S.light('lamps' if on else 'lamps_dead', lp['light'])
             if not on:
                 bpy.data.objects[f'Lamp{s}_{i}.Lantern'].data.materials[0] = look.flat('LanternOff', '#20242c', rough=0.1, spec=0.8)
